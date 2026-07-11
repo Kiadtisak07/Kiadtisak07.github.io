@@ -1,32 +1,31 @@
-# Personal Portfolio Website
+# Personal Portfolio Website — การบ้าน HW 8 (HTML + CSS + Cloud)
 
-Welcome to my personal portfolio website! This site showcases my work, skills, and professional experiences, providing an overview of who I am and the projects I’m passionate about.
+เว็บไซต์ Portfolio ส่วนตัวของ **เกียรติศักดิ์ ปรีชานนท์ (นิว)** — รหัสนักศึกษา 6810301018
+นักศึกษาสาขาวิศวกรรมคอมพิวเตอร์ คณะเทคโนโลยีดิจิทัล สถาบันเทคโนโลยีจิตรลดา (CDTI)
 
-## Table of Contents
+- **Local (IIS):** http://localhost:8080
+- **Cloud (GitHub Pages):** https://kiadtisak07.github.io
 
-- [About](#about)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Contact](#contact)
+## โครงสร้างหน้าเว็บ (8 หน้า)
 
-## About
+| ไฟล์ | หน้า |
+|--|--|
+| `index.html` | หน้าแรก — แนะนำตัว + เอฟเฟกต์พิมพ์ข้อความ |
+| `about.html` | เกี่ยวกับฉัน |
+| `roadmap.html` | เส้นทางของฉัน (การศึกษา ม.ต้น → ปริญญาตรี) |
+| `skills.html` | ทักษะ — แถบเลื่อนไอคอน |
+| `projects.html` | โปรเจกต์ — การ์ดผลงาน 4 ชิ้น |
+| `homework.html` | ผลงานการบ้าน — การ์ดชุดที่ 2-7 + เพิ่มการ์ดใหม่ได้ (localStorage) |
+| `cv.html` | ประวัติย่อ (CV / Resume) |
+| `contact.html` | ติดต่อฉัน — ฟอร์มส่งข้อความผ่านอีเมล |
 
-This website serves as a digital resume and portfolio. It's designed to offer a quick, yet comprehensive view of my professional background, skill set, and projects, making it easy for visitors to get to know me and my work.
+## เทคโนโลยี
 
-## Features
+- HTML5 + CSS3 (Flexbox / Grid, Responsive ทุกขนาดจอ, ผ่าน W3C Validator)
+- JavaScript ล้วน ไม่พึ่งไลบรารีหลัก (typing effect, scroll reveal, การ์ดการบ้านแบบ dynamic)
+- Deploy: IIS (พอร์ต 8080) และ GitHub Pages
 
-- **Responsive Design:** Optimized for all device sizes, from mobile to desktop.
-- **Project Showcase:** Visual gallery of my projects with descriptions, tech stacks, and links.
-- **Skills and Expertise:** Overview of my key skills and proficiencies.
-- **Contact Form:** Simple form to reach out directly from the website.
+## ติดต่อ
 
-## Technologies Used
-
-- **Web Development:** HTML, CSS, JavaScript
-- **Deployment:** GitHub Pages
-- **Additional Tools:** slider animation using CSS
-
-## Contact
-
-Feel free to reach out through the contact form on the website or connect via:
-- **Email:** [kiadtisakpreechanon.com](mailto:kiadtisakpreechanon.com)
+- **Email:** [kiadtisakpreechanon05@gmail.com](mailto:kiadtisakpreechanon05@gmail.com)
+- **GitHub:** [Kiadtisak07](https://github.com/Kiadtisak07)

@@ -1,7 +1,10 @@
-@import url('https://fonts.googlepis.com/css2?family=Popping:wght@300;400;500;600;700;800;900&display=swap');
+/* ============================================================
+   Portfolio Website — เกียรติศักดิ์ ปรีชานนท์ (6810301018)
+   การบ้าน HW 8 : HTML5 + CSS (Responsive Multi-page)
+   Color Template เดิม : Dark #1f242d / #323946 + Pink #FF33CC
+   ============================================================ */
 
-
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -9,43 +12,69 @@
     border: none;
     outline: none;
     scroll-behavior: smooth;
-    font-family: 'Popings',sans-serif; 
+    font-family: 'Segoe UI', 'Leelawadee UI', Tahoma, Arial, sans-serif;
 }
 
 :root {
-    --bg-color:#1f242d;
-    --second-bg-color:#323946;
-    --text-bg-color:#fff;
-    --main-color:#FF33CC;
-    --total-skill-icon:11;
-    --icon-width:12rem;
-    --total-icon-width: calc(var(--total-skill-icon)*var(--icon-width)*2);
-    --animation-duration: calc(var(--total-skill-icon)*1.5s);
+    --bg-color: #1f242d;
+    --second-bg-color: #323946;
+    --text-color: #fff;
+    --main-color: #FF33CC;
+    --main-soft: rgba(255, 51, 204, 0.35);
+    --total-skill-icon: 12;
+    --icon-width: 12rem;
+    --total-icon-width: calc(var(--total-skill-icon) * var(--icon-width) * 2);
+    --animation-duration: calc(var(--total-skill-icon) * 2s);
 }
 
-้html {
+html {
     font-size: 62.5%;
     overflow-x: hidden;
 }
 
 body {
     background: var(--bg-color);
-    color: var(--text-bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
 
+main {
+    flex: 1 0 auto;
 }
 
 section {
-    min-height: 100vh;
-    padding: 10rem 9% 2rem;
+    padding: 12rem 9% 4rem;
 }
 
+span {
+    color: var(--main-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- inline SVG icons ---------- */
+.icon {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    vertical-align: -0.125em;
+}
+
+/* ============================================================
+   Header + Navigation
+   ============================================================ */
 .header {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     padding: 2rem 9%;
-    background:var(--bg-color);
+    background: var(--bg-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -53,83 +82,167 @@ section {
 }
 
 .header.sticky {
-    border-bottom: .1rem solid rgba(0,0,0,.2);
+    border-bottom: .1rem solid rgba(0, 0, 0, .2);
+    box-shadow: 0 .3rem 1rem rgba(0, 0, 0, .3);
 }
 
-.logo{
+.logo {
     font-size: 2.5rem;
-    color: var(--text-bg-color);
-    font-weight: 600;
-    cursor:default;
+    color: var(--text-color);
+    font-weight: 700;
 }
 
 .navbar a {
-    font-size: 1.7rem;
-    color: var(--text-bg-color);
-    margin-left: 4rem;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    margin-left: 2.6rem;
     transition: .3s;
 }
 
-.navbar a:hover ,
+.navbar a:hover,
 .navbar a.active {
     color: var(--main-color);
 }
 
-#menu-icon {
-    font-size: 3.6rem;
+.menu-btn {
+    display: none;
+    background: transparent;
     color: var(--text-color);
+    font-size: 3.2rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.menu-btn .icon-close {
     display: none;
 }
-.home { 
+
+.menu-btn.open .icon-menu {
+    display: none;
+}
+
+.menu-btn.open .icon-close {
+    display: inline;
+}
+
+/* ============================================================
+   ปุ่มหลัก
+   ============================================================ */
+.btn {
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background: var(--main-color);
+    border-radius: 4rem;
+    box-shadow: 0 0 1rem var(--main-color);
+    font-size: 1.6rem;
+    color: var(--second-bg-color);
+    letter-spacing: .05rem;
+    font-weight: 600;
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: none;
+    color: var(--text-color);
+}
+
+.btn-outline {
+    background: transparent;
+    border: .2rem solid var(--main-color);
+    color: var(--main-color);
+    box-shadow: none;
+}
+
+.btn-outline:hover {
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    box-shadow: 0 0 1rem var(--main-color);
+}
+
+.heading {
+    font-size: 5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.section-intro {
+    text-align: center;
+    font-size: 1.6rem;
+    max-width: 75rem;
+    margin: -1rem auto 4rem;
+    line-height: 1.8;
+    color: #d3d7de;
+}
+
+/* ============================================================
+   หน้าแรก (Home)
+   ============================================================ */
+.home {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 4rem;
+    min-height: 100vh;
 }
 
-.home-img img {
-    width: 50vw;
-    max-width: 100%;
-    height: auto;
-    animation: floatImage 4s ease-in-out infinite;
-}
-
-
-@keyframes floatImage {
-    0% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-2.4rem);
-    }
-    100% {
-        transform: translateY(0);
-    }
+.home-content {
+    max-width: 62rem;
 }
 
 .home-content h3 {
-    font-size: 2.5rem;
+    font-size: 2.6rem;
     font-weight: 700;
 }
 
-.home-content h3:nth-of-type(2){
+.home-content h3:nth-of-type(2) {
     margin-bottom: 2rem;
 }
 
-span {
-    color: var(--main-color);
-}
-
 .home-content h1 {
-    font-size: 5.6rem;
+    font-size: 5.2rem;
     font-weight: 700;
     line-height: 1.3;
 }
 
 .home-content p {
     font-size: 1.6rem;
+    line-height: 1.8;
 }
 
-.home-content .social-media a {
+.multiple-text {
+    border-right: .25rem solid var(--main-color);
+    padding-right: .4rem;
+    animation: cursor-blink .8s step-end infinite;
+}
+
+@keyframes cursor-blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.home-img img {
+    width: 40vw;
+    max-width: 52rem;
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-2.4rem);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.social-media a {
     display: inline-flex;
     justify-content: center;
     align-items: center;
@@ -144,50 +257,29 @@ span {
     transition: .5s ease;
 }
 
-.social-media a :hover {
+.social-media a:hover {
     background: var(--main-color);
     color: var(--second-bg-color);
     box-shadow: 0 0 1rem var(--main-color);
-   
 }
 
-.btn { 
-    display: inline-block;
-    padding: 1rem 2.8rem;
-    background: var(--main-color);
-    border-radius: 4rem;
-    box-shadow: 0 0 1rem var(--main-color);
-    font-size: 1.6rem;
-    color: var(--second-bg-color);
-    letter-spacing: .1rem;
-    font-weight: 600;
-    transition: .5s ease;
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
 }
 
-.btn:hover {
-    box-shadow: none;
-    color: var(--text-bg-color);
-}
-  
+/* ============================================================
+   เกี่ยวกับฉัน (About)
+   ============================================================ */
 .about {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
     gap: 2rem;
-    background-color: var(--bg-color);
-    padding-bottom: 6rem;
 }
 
-.heading {
-    font-size: 5rem;
-    margin-bottom: 3rem;
-    text-align: center;
-}
-
-span {
-    color: var(--main-color);
-}
 .about-img {
     position: relative;
     width: 25rem;
@@ -208,19 +300,26 @@ span {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%,-50%) rotate(0);
+    transform: translate(-50%, -50%) rotate(0);
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    border-top:.2rem solid var(--bg-color) ;
-    border-bottom:.2rem solid var(--bg-color) ;
-    border-left:.2rem solid var(--main-color) ;
-    border-right:.2rem solid var(--main-color) ;
-    animation: aboutSpinner 8s infinite;
+    border-top: .2rem solid var(--bg-color);
+    border-bottom: .2rem solid var(--bg-color);
+    border-left: .2rem solid var(--main-color);
+    border-right: .2rem solid var(--main-color);
+    animation: aboutSpinner 8s linear infinite;
+}
+
+@keyframes aboutSpinner {
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
 }
 
 .about-content {
     text-align: center;
+    max-width: 80rem;
 }
 
 .about-content h3 {
@@ -230,27 +329,26 @@ span {
 .about-content p {
     font-size: 1.6rem;
     margin: 2rem 0 3rem;
+    line-height: 2;
 }
 
-@keyframes aboutSpinner {
-    100% {
-        transform: translate(-50%, -50%) rotate(360deg);
-    }
-}
-
+/* ============================================================
+   เส้นทางของฉัน (Road Map)
+   ============================================================ */
 .roadmap {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    min-height: auto;
-    padding-bottom: 5rem;
+    padding-bottom: 6rem;
 }
 
 .roadmap .roadmap-row {
     display: flex;
     flex-wrap: wrap;
     column-gap: 5rem;
+    width: 100%;
+    max-width: 90rem;
 }
 
 .roadmap-row .roadmap-column {
@@ -282,6 +380,16 @@ span {
     border-radius: 50%;
 }
 
+.roadmap-content .content {
+    position: relative;
+    padding: 1.5rem;
+    border: .2rem solid var(--main-color);
+    border-radius: .6rem;
+    margin-bottom: 2rem;
+    overflow: hidden;
+    z-index: 1;
+}
+
 .roadmap-content .content::before {
     content: '';
     position: absolute;
@@ -289,7 +397,7 @@ span {
     left: 0;
     width: 0;
     height: 100%;
-    background: var(--main-color);
+    background: var(--main-soft);
     z-index: -1;
     transition: .5s;
 }
@@ -297,25 +405,16 @@ span {
 .roadmap-content .content:hover::before {
     width: 100%;
 }
-    
-
-
-.roadmap-content .content {
-    position: relative;
-    padding: 1.5rem;
-    border: .2rem solid var(--main-color);
-    border-radius: .6rem;
-    margin-bottom: 2rem;
-}
 
 .roadmap-content .content .year {
     font-size: 1.5rem;
-    color: var(--text-bg-color);
+    color: var(--text-color);
     padding-bottom: 1rem;
 }
 
-.roadmap-content .content .year i {
-    padding-right: .5rem;
+.roadmap-content .content .year .icon {
+    color: var(--main-color);
+    margin-right: .6rem;
 }
 
 .roadmap-content .content h3 {
@@ -327,32 +426,42 @@ span {
     padding-top: .5rem;
 }
 
+/* ============================================================
+   ทักษะ (Skills) — แถบเลื่อนไอคอน
+   ============================================================ */
+.skills {
+    padding-bottom: 6rem;
+}
+
 .slider {
     position: relative;
     width: auto;
-    height: 12rem;
-    background-color: var(--second-bg-color);
+    height: 14rem;
+    background: var(--second-bg-color);
     box-shadow: 0 .8rem 1.4rem -.2rem var(--main-color);
     display: flex;
     align-items: center;
     overflow: hidden;
+    border-radius: 1rem;
 }
 
-.slider::before,.slider::after{
+.slider::before,
+.slider::after {
     position: absolute;
     content: "";
     height: 100%;
-    width: var(--icon-width);
+    width: 6rem;
+    z-index: 2;
 }
 
 .slider::before {
     left: 0;
-    background: linear-gradient(to right,var(--main-color) 0%,var(--second-bg-color) 100%);
+    background: linear-gradient(to right, var(--bg-color) 0%, transparent 100%);
 }
 
 .slider::after {
     right: 0;
-    background: linear-gradient(to left,var(--main-color) 0%,var(--second-bg-color) 100%);
+    background: linear-gradient(to left, var(--bg-color) 0%, transparent 100%);
 }
 
 .slider ul.skill {
@@ -360,7 +469,7 @@ span {
     width: var(--total-icon-width);
     display: flex;
     animation: slideLeft var(--animation-duration) linear infinite;
-} 
+}
 
 .slider:hover ul.skill {
     animation-play-state: paused;
@@ -368,7 +477,7 @@ span {
 
 @keyframes slideLeft {
     100% {
-        transform: translateX(calc(-100%/2));
+        transform: translateX(calc(-100% / 2));
     }
 }
 
@@ -376,7 +485,51 @@ ul.skill li.skill-icon {
     width: var(--icon-width);
     font-size: 6rem;
     text-align: center;
-    margin-left: 3rem;
+    flex-shrink: 0;
+}
+
+.skill-icon .skill-name {
+    display: block;
+    font-size: 1.4rem;
+    color: var(--text-color);
+    margin-top: .6rem;
+}
+
+.skill-tags {
+    margin-top: 5rem;
+    text-align: center;
+}
+
+.skill-tags h3 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--second-bg-color);
+    color: var(--text-color);
+    border: .2rem solid var(--main-color);
+    padding: .6rem 2rem;
+    border-radius: 999px;
+    font-size: 1.5rem;
+    margin: .5rem;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.tag:hover {
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    box-shadow: 0 0 1rem var(--main-color);
+}
+
+/* ============================================================
+   โปรเจกต์ (Projects)
+   ============================================================ */
+.project {
+    background: var(--second-bg-color);
+    padding-bottom: 8rem;
 }
 
 .project h2 {
@@ -395,19 +548,19 @@ ul.skill li.skill-icon {
     border-radius: 2rem;
     box-shadow: 0 0 1rem var(--main-color);
     overflow: hidden;
-    display: inline-block;
-    max-width: 100%;
-    padding: 1rem;
-    word-wrap: break-word;
+    background: var(--bg-color);
 }
 
 .project-box img {
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+    display: block;
 }
 
 .project-box:hover img {
     transform: scale(1.1);
-    transition: .5s ease;
 }
 
 .project-box .project-layer {
@@ -416,7 +569,7 @@ ul.skill li.skill-icon {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(rgba(0, 0, 0, .1), var(--main-color));
+    background: linear-gradient(rgba(31, 36, 45, .3), var(--main-color));
     display: flex;
     justify-content: center;
     align-items: center;
@@ -432,12 +585,13 @@ ul.skill li.skill-icon {
 }
 
 .project-layer h4 {
-    font-size: 3rem;
+    font-size: 2.4rem;
 }
 
 .project-layer p {
-    font-size: 1rem;
-    margin: .3rem 0 1;
+    font-size: 1.4rem;
+    margin: .5rem 0 1.5rem;
+    line-height: 1.6;
 }
 
 .project-layer a {
@@ -446,18 +600,365 @@ ul.skill li.skill-icon {
     align-items: center;
     width: 5rem;
     height: 5rem;
-    background: var(--text-bg-color);
+    background: var(--text-color);
+    border-radius: 50%;
+    font-size: 2.2rem;
+    color: var(--second-bg-color);
+    transition: .3s;
+}
+
+.project-layer a:hover {
+    transform: scale(1.1);
+}
+
+/* ============================================================
+   ผลงานการบ้าน (Homework) — Dynamic Cards
+   ============================================================ */
+.homework {
+    padding-bottom: 8rem;
+}
+
+.hw-actions {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hw-note {
+    text-align: center;
+    font-size: 1.4rem;
+    color: #aab0bb;
+    margin-bottom: 4rem;
+}
+
+.hw-form-wrap {
+    max-width: 64rem;
+    margin: 0 auto 5rem;
+}
+
+.hw-form {
+    background: var(--second-bg-color);
+    border: .2rem solid var(--main-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    box-shadow: 0 0 1.5rem var(--main-soft);
+}
+
+.hw-form h3 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.hw-form-field {
+    margin-bottom: 1.8rem;
+}
+
+.hw-form-field label {
+    display: block;
+    font-size: 1.5rem;
+    margin-bottom: .6rem;
+    color: var(--text-color);
+}
+
+.hw-form-field input,
+.hw-form-field textarea {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border: .2rem solid var(--main-color);
+    border-radius: .6rem;
+    resize: vertical;
+}
+
+.hw-form-field input::placeholder,
+.hw-form-field textarea::placeholder {
+    color: #8b93a1;
+}
+
+.hw-form-btns {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.hw-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr));
+    gap: 2.5rem;
+}
+
+.hw-card {
+    background: var(--second-bg-color);
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+    border: .2rem solid transparent;
+    transition: .4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.hw-card:hover {
+    border-color: var(--main-color);
+    box-shadow: 0 0 1.2rem var(--main-color);
+    transform: translateY(-.6rem);
+}
+
+.hw-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.hw-number {
+    display: inline-block;
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    font-size: 1.4rem;
+    font-weight: 700;
+    padding: .4rem 1.4rem;
+    border-radius: 999px;
+}
+
+.hw-custom-badge {
+    font-size: 1.3rem;
+    color: var(--main-color);
+    font-weight: 600;
+}
+
+.hw-card h3 {
+    font-size: 2.1rem;
+    margin-bottom: 1rem;
+}
+
+.hw-card .hw-desc {
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: #d3d7de;
+    flex: 1 0 auto;
+    margin-bottom: 2rem;
+}
+
+.hw-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.hw-buttons .btn {
+    padding: .8rem 2rem;
+    font-size: 1.4rem;
+}
+
+.hw-delete {
+    background: transparent;
+    border: .2rem solid #ff5555;
+    color: #ff5555;
+    box-shadow: none;
+}
+
+.hw-delete:hover {
+    background: #ff5555;
+    color: var(--text-color);
+    box-shadow: 0 0 1rem #ff5555;
+}
+
+/* ---------- Modal ดูรายละเอียด ---------- */
+.hw-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+    padding: 2rem;
+}
+
+.hw-modal[hidden] {
+    display: none;
+}
+
+.hw-modal-box {
+    background: var(--second-bg-color);
+    border: .2rem solid var(--main-color);
+    border-radius: 1.5rem;
+    box-shadow: 0 0 2rem var(--main-color);
+    max-width: 60rem;
+    width: 100%;
+    padding: 3.5rem;
+    position: relative;
+}
+
+.hw-modal-box h3 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+    color: var(--main-color);
+}
+
+.hw-modal-box p {
+    font-size: 1.6rem;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.hw-modal-close {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    background: transparent;
+    color: var(--text-color);
+    font-size: 2.4rem;
+    cursor: pointer;
+    transition: .3s;
+    line-height: 1;
+}
+
+.hw-modal-close:hover {
+    color: var(--main-color);
+    transform: rotate(90deg);
+}
+
+/* ============================================================
+   CV / Resume
+   ============================================================ */
+.cv {
+    padding-bottom: 8rem;
+}
+
+.cv-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    max-width: 100rem;
+    margin: 0 auto;
+}
+
+.cv-side {
+    flex: 1 1 28rem;
+    background: var(--second-bg-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    text-align: center;
+    border-top: .5rem solid var(--main-color);
+}
+
+.cv-photo {
+    width: 18rem;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 50%;
+    border: .3rem solid var(--main-color);
+    box-shadow: 0 0 1.5rem var(--main-soft);
+}
+
+.cv-side h3 {
+    font-size: 2.2rem;
+    margin-top: 2rem;
+}
+
+.cv-sub {
+    font-size: 1.5rem;
+    color: #c3c8d1;
+    margin-top: .5rem;
+}
+
+.cv-side h4 {
+    font-size: 1.8rem;
+    color: var(--main-color);
+    margin: 2.5rem 0 1.2rem;
+    border-top: .1rem dashed rgba(255, 255, 255, .2);
+    padding-top: 2rem;
+}
+
+.cv-contact {
+    list-style: none;
+    text-align: left;
+}
+
+.cv-contact li {
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+    line-height: 1.6;
+    word-break: break-word;
+}
+
+.cv-contact .icon {
+    color: var(--main-color);
+    margin-right: .8rem;
+    font-size: 1.7rem;
+}
+
+.cv-contact a {
+    color: var(--text-color);
+    transition: .3s;
+}
+
+.cv-contact a:hover {
+    color: var(--main-color);
+}
+
+.cv-main {
+    flex: 2 1 46rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.cv-block {
+    background: var(--second-bg-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    border-left: .5rem solid var(--main-color);
+}
+
+.cv-block h4 {
+    font-size: 2.2rem;
+    color: var(--main-color);
+    margin-bottom: 2rem;
+}
+
+.cv-block ul {
+    list-style: none;
+}
+
+.cv-block li {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    margin-bottom: 1.6rem;
+    padding-left: 2.2rem;
+    position: relative;
+}
+
+.cv-block li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 1rem;
+    width: .9rem;
+    height: .9rem;
+    background: var(--main-color);
     border-radius: 50%;
 }
 
-.project-layer a i {
-    font-size: 2rem;
-    color: var(--second-bg-color);
+.cv-block li strong {
+    display: block;
+    font-size: 1.7rem;
 }
 
+.cv-block .cv-year {
+    color: var(--main-color);
+    font-size: 1.4rem;
+    font-weight: 600;
+}
 
+/* ============================================================
+   ติดต่อฉัน (Contact)
+   ============================================================ */
 .contact {
-    min-height: auto;
     padding-bottom: 7rem;
 }
 
@@ -480,19 +981,21 @@ ul.skill li.skill-icon {
     margin: .8rem 0;
 }
 
-.contact form .input-box .input-field input,.contact form .textarea-field textarea {
+.contact form .input-box .input-field input,
+.contact form .textarea-field textarea {
     width: 100%;
     height: 100%;
     padding: 1.5rem;
     font-size: 1.6rem;
-    color: var(--text-bg-color);
+    color: var(--text-color);
     background: transparent;
     border-radius: .6rem;
     border: .2rem solid var(--main-color);
 }
 
-.contact form .input-box .input-field input::placeholder,.contact form .textarea-field textarea::placeholder {
-    color: var(--text-bg-color);
+.contact form .input-box .input-field input::placeholder,
+.contact form .textarea-field textarea::placeholder {
+    color: var(--text-color);
 }
 
 .contact form .focus {
@@ -501,7 +1004,7 @@ ul.skill li.skill-icon {
     left: 0;
     width: 0;
     height: 100%;
-    background: var(--main-color);
+    background: var(--main-soft);
     border-radius: .6rem;
     z-index: -1;
     transition: .5s;
@@ -514,7 +1017,6 @@ ul.skill li.skill-icon {
     width: 100%;
 }
 
-
 .contact form .textarea-field {
     position: relative;
     margin: .8rem 0 2.7rem;
@@ -524,15 +1026,57 @@ ul.skill li.skill-icon {
     resize: none;
 }
 
-.contact form .btn-box.btns .btn {
+.contact form .btn-box .btn {
     cursor: pointer;
 }
 
+.contact-channels {
+    max-width: 70rem;
+    margin: 5rem auto 0;
+    background: var(--second-bg-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    text-align: center;
+}
+
+.contact-channels h3 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.contact-channels ul {
+    list-style: none;
+}
+
+.contact-channels li {
+    font-size: 1.6rem;
+    margin: 1.2rem 0;
+}
+
+.contact-channels .icon {
+    color: var(--main-color);
+    margin-right: .8rem;
+    font-size: 1.8rem;
+}
+
+.contact-channels a {
+    color: var(--text-color);
+    transition: .3s;
+}
+
+.contact-channels a:hover {
+    color: var(--main-color);
+}
+
+/* ============================================================
+   Footer
+   ============================================================ */
 .footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    gap: 1.5rem;
     padding: 2rem 9%;
     background: var(--second-bg-color);
 }
@@ -542,11 +1086,12 @@ ul.skill li.skill-icon {
 }
 
 .footer-iconTop a {
-    position: relative;
     display: inline-flex;
     justify-content: center;
     align-items: center;
     padding: .8rem;
+    font-size: 2.2rem;
+    color: var(--second-bg-color);
     background: var(--main-color);
     border: .2rem solid var(--main-color);
     border-radius: .6rem;
@@ -556,58 +1101,69 @@ ul.skill li.skill-icon {
 
 .footer-iconTop a:hover {
     box-shadow: none;
-    color: var(--text-bg-color);
-    width: 100%;
+    color: var(--text-color);
 }
 
-/* BREAKPOINTS  */
-@media (max-width:1200px) {
+/* ============================================================
+   เอฟเฟกต์ปรากฏเมื่อเลื่อน (Scroll Reveal)
+   ============================================================ */
+html.js [data-reveal] {
+    opacity: 0;
+    transform: translateY(3rem);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+html.js [data-reveal].show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html.js [data-reveal],
+    .home-img img,
+    .about-img .circle-spin,
+    .slider ul.skill,
+    .multiple-text {
+        animation: none;
+        transition: none;
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ============================================================
+   Responsive Breakpoints
+   ============================================================ */
+@media (max-width: 1200px) {
     html {
         font-size: 55%;
     }
 }
 
-@media (max-width:991px) {
+@media (max-width: 1024px) {
     .header {
-        padding: 2rem 3%;
+        padding: 2rem 4%;
     }
 
     section {
-        padding: 10rem 3% 2rem;
+        padding: 12rem 4% 4rem;
     }
 
-    .roadmap {
-        padding-bottom: 7rem;
-    }
-
-    .project {
-        padding-bottom: 7rem;
-    }
-
-    .contact {
-        min-height: auto;
-    }
-
-    .footer {
-        padding: 2rem 3%;
-    }
-}
-
-@media (max-width:768px) {
-    #menu-icon {
-        display: block;
+    .menu-btn {
+        display: inline-block;
     }
 
     .navbar {
         position: absolute;
-        top:100%;
-        width: 100%;
+        top: 100%;
         left: 0;
-        padding: 1rem 3%;
+        width: 100%;
+        padding: 1rem 4%;
         background: var(--bg-color);
-        border-top: .1rem  solid rgba(0,0,0,.2);
-        box-shadow: 0 .5rem 1rem rgba(0,0,0,.2);
-        display: none ;
+        border-top: .1rem solid rgba(0, 0, 0, .2);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
+        display: none;
     }
 
     .navbar.active {
@@ -620,16 +1176,23 @@ ul.skill li.skill-icon {
         margin: 3rem 0;
     }
 
+    .footer {
+        padding: 2rem 4%;
+    }
+}
+
+@media (max-width: 768px) {
     .home {
         flex-direction: column;
+        text-align: center;
     }
 
     .home-content h3 {
-        font-size: 2.6rem;
+        font-size: 2.4rem;
     }
 
     .home-content h1 {
-        font-size: 5rem;
+        font-size: 4.6rem;
     }
 
     .home-img img {
@@ -637,25 +1200,16 @@ ul.skill li.skill-icon {
         margin-top: 4rem;
     }
 
-    .about {
-        flex-direction: column-reverse;
-    }
-
-    .about-img img {
-        width: 70%;
-        margin-top: 4rem;
-    }
-
-    .roadmap h2 {
-        margin-bottom: 3rem;
-    } 
-
-    .project h2 {
-        margin-bottom: 3rem;
+    .btn-group {
+        justify-content: center;
     }
 
     .project-container {
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cv-container {
+        flex-direction: column;
     }
 }
 
@@ -664,45 +1218,34 @@ ul.skill li.skill-icon {
         grid-template-columns: 1fr;
     }
 
-        .about-img img {
-        width: 60%;
-        margin-top: 3rem;
-    }
-}
-
-@media (max-width : 450px) {
-    html {
-        font-size: 50%;
+    .hw-container {
+        grid-template-columns: 1fr;
     }
 
-    .about-img img {
-        width: 60%;
-        margin-top: 2rem;
-    }
-
-    
-    .contact form .input-box .input-field input {
+    .contact form .input-box .input-field {
         width: 100%;
     }
 }
 
-@media (max-width:364px) {
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+
+    .about-img {
+        width: 20rem;
+        height: 20rem;
+    }
+}
+
+@media (max-width: 364px) {
     .home-img img {
         width: 90vw;
     }
 
-    .about-img img {
-        width: 55%;
-        margin-top: 4rem;
-    }
-
-    
     .footer {
         flex-direction: column-reverse;
-    }
-
-    .footer p {
+        justify-content: center;
         text-align: center;
-        margin-top: 2rem;
     }
 }

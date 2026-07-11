@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ทักษะและเครื่องมือที่ เกียรติศักดิ์ ปรีชานนท์ ใช้งาน เช่น HTML, CSS, JavaScript, Python, C#, IIS">
+    <title>ทักษะ | Portfolio เกียรติศักดิ์ ปรีชานนท์</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ส่วนหัวและเมนูนำทาง -->
+    <header class="header">
+        <a href="index.html" class="logo">New<span>.</span>Portfolio</a>
+
+        <button type="button" class="menu-btn" id="menu-icon" aria-label="เปิดหรือปิดเมนู" aria-expanded="false">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.7 4.3 12 10.6l6.3-6.3 1.4 1.4L13.4 12l6.3 6.3-1.4 1.4L12 13.4l-6.3 6.3-1.4-1.4L10.6 12 4.3 5.7 5.7 4.3z"/></svg>
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html">หน้าแรก</a>
+            <a href="about.html">เกี่ยวกับฉัน</a>
+            <a href="roadmap.html">เส้นทางของฉัน</a>
+            <a href="skills.html" class="active">ทักษะ</a>
+            <a href="projects.html">โปรเจกต์</a>
+            <a href="homework.html">ผลงานการบ้าน</a>
+            <a href="cv.html">CV</a>
+            <a href="contact.html">ติดต่อฉัน</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ส่วนทักษะ -->
+        <section class="skills">
+            <h2 class="heading">ทักษะ<span>ของฉัน</span></h2>
+            <p class="section-intro">
+                เครื่องมือและเทคโนโลยีที่ผมเคยใช้งานจริง ทั้งจากการเรียนและการทำโปรเจกต์
+                (เลื่อนเมาส์ไปวางบนแถบเพื่อหยุดการเลื่อน)
+            </p>
+
+            <div class="slider" data-reveal>
+                <ul class="skill">
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:html" aria-hidden="true"></iconify-icon><span class="skill-name">HTML5</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:css" aria-hidden="true"></iconify-icon><span class="skill-name">CSS3</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:javascript" aria-hidden="true"></iconify-icon><span class="skill-name">JavaScript</span></li>
+                    <li class="skill-icon"><iconify-icon icon="vscode-icons:file-type-python" aria-hidden="true"></iconify-icon><span class="skill-name">Python</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:figma-light" aria-hidden="true"></iconify-icon><span class="skill-name">Figma</span></li>
+                    <li class="skill-icon"><iconify-icon icon="arcticons:openai-chatgpt" aria-hidden="true"></iconify-icon><span class="skill-name">ChatGPT</span></li>
+                    <li class="skill-icon"><iconify-icon icon="logos:grammarly-icon" aria-hidden="true"></iconify-icon><span class="skill-name">Grammarly</span></li>
+                    <li class="skill-icon"><iconify-icon icon="devicon:canva" aria-hidden="true"></iconify-icon><span class="skill-name">Canva</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:github-light" aria-hidden="true"></iconify-icon><span class="skill-name">GitHub</span></li>
+                    <li class="skill-icon"><iconify-icon icon="vscode-icons:file-type-excel" aria-hidden="true"></iconify-icon><span class="skill-name">Excel</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:discord" aria-hidden="true"></iconify-icon><span class="skill-name">Discord</span></li>
+                    <li class="skill-icon"><iconify-icon icon="logos:monday-icon" aria-hidden="true"></iconify-icon><span class="skill-name">Monday</span></li>
+
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:html" aria-hidden="true"></iconify-icon><span class="skill-name">HTML5</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:css" aria-hidden="true"></iconify-icon><span class="skill-name">CSS3</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:javascript" aria-hidden="true"></iconify-icon><span class="skill-name">JavaScript</span></li>
+                    <li class="skill-icon"><iconify-icon icon="vscode-icons:file-type-python" aria-hidden="true"></iconify-icon><span class="skill-name">Python</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:figma-light" aria-hidden="true"></iconify-icon><span class="skill-name">Figma</span></li>
+                    <li class="skill-icon"><iconify-icon icon="arcticons:openai-chatgpt" aria-hidden="true"></iconify-icon><span class="skill-name">ChatGPT</span></li>
+                    <li class="skill-icon"><iconify-icon icon="logos:grammarly-icon" aria-hidden="true"></iconify-icon><span class="skill-name">Grammarly</span></li>
+                    <li class="skill-icon"><iconify-icon icon="devicon:canva" aria-hidden="true"></iconify-icon><span class="skill-name">Canva</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:github-light" aria-hidden="true"></iconify-icon><span class="skill-name">GitHub</span></li>
+                    <li class="skill-icon"><iconify-icon icon="vscode-icons:file-type-excel" aria-hidden="true"></iconify-icon><span class="skill-name">Excel</span></li>
+                    <li class="skill-icon"><iconify-icon icon="skill-icons:discord" aria-hidden="true"></iconify-icon><span class="skill-name">Discord</span></li>
+                    <li class="skill-icon"><iconify-icon icon="logos:monday-icon" aria-hidden="true"></iconify-icon><span class="skill-name">Monday</span></li>
+                </ul>
+            </div>
+
+            <div class="skill-tags" data-reveal>
+                <h3>สิ่งที่กำลัง<span>เรียนรู้เพิ่มเติม</span></h3>
+                <span class="tag">C#</span>
+                <span class="tag">ASP.NET</span>
+                <span class="tag">IIS Web Server</span>
+                <span class="tag">SQL Database</span>
+                <span class="tag">Git &amp; GitHub</span>
+                <span class="tag">Backend Development</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; พ.ศ. 2569 เกียรติศักดิ์ ปรีชานนท์ | สงวนลิขสิทธิ์ทุกประการ</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#" aria-label="กลับขึ้นด้านบนสุดของหน้า">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 5 8 8-1.4 1.4L13 8.8V20h-2V8.8l-5.6 5.6L4 13l8-8z"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.7/dist/iconify-icon.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

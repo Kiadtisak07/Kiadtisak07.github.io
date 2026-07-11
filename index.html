@@ -1,278 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th" class="no-js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio Website</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <!-- box icon  -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- custom css -->
-     <link rel="stylesheet" href="style.css">
+    <meta name="description" content="เว็บไซต์ Portfolio ส่วนตัวของ เกียรติศักดิ์ ปรีชานนท์ นักศึกษาวิศวกรรมคอมพิวเตอร์ สถาบันเทคโนโลยีจิตรลดา">
+    <title>หน้าแรก | Portfolio เกียรติศักดิ์ ปรีชานนท์</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- header design -->
+    <!-- ส่วนหัวและเมนูนำทาง -->
     <header class="header">
-            <a href="#" class="logo">Portfolio</a>
-            
-            <li class='bx bx-menu' id="menu-icon"></li>
+        <a href="index.html" class="logo">New<span>.</span>Portfolio</a>
 
-            <nav class="navbar">
-                <a href="#about">About</a>
-                <a href="#roadmap">Roadmap</a>
-                <a href="#skills">Skills</a>
-                <a href="#project">Project</a>
-                <a href="#contact">Contact</a>
-            </nav>
+        <button type="button" class="menu-btn" id="menu-icon" aria-label="เปิดหรือปิดเมนู" aria-expanded="false">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.7 4.3 12 10.6l6.3-6.3 1.4 1.4L13.4 12l6.3 6.3-1.4 1.4L12 13.4l-6.3 6.3-1.4-1.4L10.6 12 4.3 5.7 5.7 4.3z"/></svg>
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html" class="active">หน้าแรก</a>
+            <a href="about.html">เกี่ยวกับฉัน</a>
+            <a href="roadmap.html">เส้นทางของฉัน</a>
+            <a href="skills.html">ทักษะ</a>
+            <a href="projects.html">โปรเจกต์</a>
+            <a href="homework.html">ผลงานการบ้าน</a>
+            <a href="cv.html">CV</a>
+            <a href="contact.html">ติดต่อฉัน</a>
+        </nav>
     </header>
 
-    <!-- home section design  -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Welcome to my Portfolio</h3>
-            <h1>Kiadtisak Preechanon</h1>
-            <h3> I'm a <span class="multiple-text"></span></h3>
-            <p>Nice to meet you I'm a passionate student with a keen interest in exploring various emerging technologies<br> Let's feel free to explore my projects and get in touch <!DOCTYPE html></p>
+    <main>
+        <!-- ส่วนแนะนำตัว (Hero) -->
+        <section class="home">
+            <div class="home-content" data-reveal>
+                <h3>ยินดีต้อนรับสู่ Portfolio ของฉัน</h3>
+                <h1>เกียรติศักดิ์ ปรีชานนท์</h1>
+                <h3>ฉันเป็น<span class="multiple-text">นักศึกษาปริญญาตรี</span></h3>
+                <p>
+                    สวัสดีครับ ผมชื่อเล่นว่า "นิว" เป็นนักศึกษาที่หลงใหลในการเรียนรู้เทคโนโลยีใหม่ ๆ
+                    โดยเฉพาะด้านการพัฒนาเว็บฝั่งเซิร์ฟเวอร์ (Backend Development)
+                    เชิญชมผลงานและโปรเจกต์ของผมได้ตามสบาย แล้วอย่าลืมทักทายกันได้ที่หน้าติดต่อนะครับ
+                </p>
 
-            <div class="social-media">
-                <a href="https://github.com/Kiadtisak05"><i class='bx bxl-github'></i></a>
-                <a href="https://www.instagram.com/kiadtisakpreechanon/profilecard/?igsh=OTNkcjNybmZxYzkx"><i class='bx bxl-instagram'></i></a>
-            </div>
-        </div>
-            <div class="home-img">
-                <img src="images/home-imge.png" alt="">
-            </div>
-    </section>
-
-    <!-- about section design -->
-    <section class="about" id="about">
-        <h2 class="heading">About <span>Me</span></h2>
-
-        <div class="about-img">
-            <img src="images/about-img.png" alt="">
-            <span class="circle-spin"></span>
-        </div>
-
-        <div class="about-content">
-            <h3>Mr.Kiadtisak Preechanon</h3>
-            <p>My full name is Kiadtisak Preechanon you can just call me New it is easier to remember 
-                <br>I’m the Vice President of the Student Council and the Chairman of the Environmental Conservation <br>Core Committee of Traimit Wittayalai school<br>I would like to pursue a career as an IT Product Manager you can reach me <br>at : kiadtisakpreechanon05@gmail.com</p>
-        </div>
-</section>
-
-    <!-- roadmap section design -->
-<section class="roadmap" id="roadmap">
-     <h2 class="heading">My <span>Road Map</span></h2>
-
-    <div class="roadmap-row">
-        <div class="roadmap-column">
-            <h3 class="title">Education</h3>
-
-            <div class="roadmap-box">
-                <div class="roadmap-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bx-calendar'></i>2019 - 2022</div>
-                        <h3>Junior High School - Thonbureeworatepeepalaruk School</h3>
-                        <p>GPA:3.94</p>
-                    </div>
+                <div class="social-media">
+                    <a href="https://github.com/Kiadtisak07" aria-label="GitHub ของฉัน">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/kiadtisakpreechanon/profilecard/?igsh=OTNkcjNybmZxYzkx" aria-label="Instagram ของฉัน">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+                    </a>
                 </div>
 
-                <div class="roadmap-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bx-calendar'></i>2022 - 2024</div>
-                        <h3>Senior High School - Traimitwitthayalai School</h3>
-                        <p>GPA:3.94</p>
-                    </div>
-                </div>
-
-                <h3 class="title">Dream career</h3>
-                <div class="roadmap-content">
-                <div class="content">
-                    <div class="year"><i class='bx bx-calendar'></i>Future</div>
-                        <h3>UX/UI Designer</h3>
-                        <p>Digital Service Company</p>
-                    </div>
-                </div>
-
-                <div class="roadmap-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bx-calendar'></i>Future</div>
-                        <h3>IT Project Associate</h3>
-                        <p>Digital Service Company</p>
-                    </div>
-                </div>
-        
-                <div class="roadmap-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bx-calendar'></i>Future</div>
-                        <h3>Assistant IT Product Manager</h3>
-                        <p>Digital Service Company</p>
-                    </div>
-                </div>
-
-            </div>
-         </div>
-    </div>
-
-</section>
-    
-    <!-- skills section design  -->
-   <section class="skills" id="skills">
-    <script defer src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.7/dist/iconify-icon.min.js"></script>
-        <h2 class="heading">My <span>Skills</span></h2>
-        <div class="slider">
-            <ul class="skill">
-                <li class="skill-icon"><iconify-icon icon="skill-icons:html">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:css">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:javascript">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="vscode-icons:file-type-python">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:figma-light">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="arcticons:openai-chatgpt"  style="color: white">
-                </iconify-icon>
-                <li class="skill-icon"><iconify-icon icon="logos:grammarly-icon">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="devicon:canva">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:github-light">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="mdi:microsoft-excel"  style="color: #2e8a51">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:discord">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="logos:monday-icon">
-                </iconify-icon></li>
-
-                <li class="skill-icon"><iconify-icon icon="skill-icons:html">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:css">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:javascript">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="vscode-icons:file-type-python">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:figma-light">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="arcticons:openai-chatgpt"  style="color: white">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="logos:grammarly-icon">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="devicon:canva">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:github-light">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="mdi:microsoft-excel"  style="color: #2e8a51">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="skill-icons:discord">
-                </iconify-icon></li>
-                <li class="skill-icon"><iconify-icon icon="logos:monday-icon">
-                </iconify-icon></li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- project section design  -->
-     <section class="project" id="project">
-        <h2 class="heading">My <span>Project</span></h2>
-
-        <div class="project-container">
-           <div class="project-box">
-                 <img src="images/Trend Tech Website.png" alt="">
-                <div class="project-layer">
-                    <p>The website provides intriguing insights into technology in China and reflects the country's future direction. <br>The content includes e-commerce, electric vehicles, artificial intelligence, computer chips, humanoid robotics.</p>
-                    <a href="https://sites.google.com/view/kiadtisak-pree-chanon/home"><i class='bx bx-link-external'>
-                    </i></a>
+                <div class="btn-group">
+                    <a href="homework.html" class="btn">ดูผลงานการบ้าน</a>
+                    <a href="cv.html" class="btn btn-outline">ดู CV ของฉัน</a>
                 </div>
             </div>
 
-        <div class="project-box">
-                <img src="images/ADMON.png" alt="">
-               <div class="project-layer">
-                   <p>The Learning platform enables decentralized ownership <br>of educational content through NFT-based rewards. <br>As students progress through their courses, they can earn unique NFTs that represent achievements, collectibles, or course materials. Educators have the opportunity to create limited-edition NFT resources, which can motivate students to engage more deeply in their studies while potentially enhancing the value of their academic and professional journeys.Please set the default device size to iPhone 16.</p>
-                   <a href="https://www.figma.com/proto/3KFyKAIH71mZvyLXW8YOyv/Fighting?node-id=2-3&node-type=canvas&t=u6toZQTGdlDSHMTI-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A3"><i class='bx bx-link-external'></i></a>
-               </div>
-           </div>
+            <div class="home-img" data-reveal>
+                <img src="images/home-imge.png" alt="ภาพประกอบนักพัฒนาเว็บไซต์กำลังทำงาน">
+            </div>
+        </section>
+    </main>
 
-           <div class="project-box">
-                <img src="images/Dismantling and Sorting E-Waste.png" alt="">
-                <div class="project-layer">
-                    <p>Automated Sorting E-Waste <br>The technique employs CNNs to identify and classify various electronic components like Printed Circuit Board, Mobile Battery, and Wires in e-waste. With high-accuracy image classification, components are automatically detected, enabling precise dismantling processes and efficient sorting for further processing.</p>
-                    <a href="https://teachablemachine.withgoogle.com/models/qfuJzlPb4/"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-       <div class="project-box">
-            <img src="images/Growing Sunflowers Sprouts Dashboard.png" alt="">
-            <div class="project-layer">
-                <p>Growing Sunflowers Sprouts Dashboard <br>designed to monitor, analyze, and present plant growth data in real time. This dashboard provides an insightful and interactive way to visualize key growth metrics and environmental factors affecting plants.</p>
-                <a href="https://1drv.ms/x/c/5966a7ea4d08eff6/EfbvCE3qp2YggFlJDQAAAAABEQe8A9vvzyv1bvOZACs9nA"><i class='bx bx-link-external'></i></a>
-            </div>
-        </div>
-    </div>
-     </section>
-
-    <!-- contact section design -->
-     <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me !</span></h2>
-    
-        <form id="contactForm" action="javascript:void(0);">
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="text" id="fullName" placeholder="Full Name" required>
-                    <span class="focus"></span>
-                </div>
-                <div class="input-field">
-                    <input type="email" id="emailAddress" placeholder="Email Address" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-    
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="number" id="mobileNumber" placeholder="Mobile Number" required>
-                    <span class="focus"></span>
-                </div>
-                <div class="input-field">
-                    <input type="text" id="emailSubject" placeholder="Email Subject" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-    
-            <div class="textarea-field">
-                <textarea id="messageContent" cols="30" rows="10" placeholder="Your Message" required></textarea>
-                <span class="focus"></span>
-            </div>
-    
-            <div class="btn-box btns">
-                <button type="submit" class="btn" onclick="sendEmail()">Submit</button>
-            </div>
-        </form>
-    </section>
-
-    <!-- footer design  -->
-     <footer class="footer">
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer class="footer">
         <div class="footer-text">
-            <p>Copyright &copy; 2024 by Kiadtisak Preechanon | All Rights Reserved</p>
+            <p>Copyright &copy; พ.ศ. 2569 เกียรติศักดิ์ ปรีชานนท์ | สงวนลิขสิทธิ์ทุกประการ</p>
         </div>
-
         <div class="footer-iconTop">
-            <a href="#"><i class='bx bxs-up-arrow' ></i></a>
+            <a href="#" aria-label="กลับขึ้นด้านบนสุดของหน้า">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 5 8 8-1.4 1.4L13 8.8V20h-2V8.8l-5.6 5.6L4 13l8-8z"/></svg>
+            </a>
         </div>
-     </footer>
+    </footer>
 
-     <!-- scroll reveal  -->
-     <script src="https://unpkg.com/scrollreveal"></script>
-     
-     <!-- scroll reveal  -->
-     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-
-    <!-- custom js  -->
-     <script src="script.js"></script>
-     
+    <script src="script.js"></script>
 </body>
 </html>

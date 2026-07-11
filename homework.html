@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ผลงานการบ้านรายวิชา Backend Developer ของ เกียรติศักดิ์ ปรีชานนท์ พร้อมปุ่มดูรายละเอียดและดาวน์โหลดไฟล์">
+    <title>ผลงานการบ้าน | Portfolio เกียรติศักดิ์ ปรีชานนท์</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ส่วนหัวและเมนูนำทาง -->
+    <header class="header">
+        <a href="index.html" class="logo">New<span>.</span>Portfolio</a>
+
+        <button type="button" class="menu-btn" id="menu-icon" aria-label="เปิดหรือปิดเมนู" aria-expanded="false">
+            <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.7 4.3 12 10.6l6.3-6.3 1.4 1.4L13.4 12l6.3 6.3-1.4 1.4L12 13.4l-6.3 6.3-1.4-1.4L10.6 12 4.3 5.7 5.7 4.3z"/></svg>
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html">หน้าแรก</a>
+            <a href="about.html">เกี่ยวกับฉัน</a>
+            <a href="roadmap.html">เส้นทางของฉัน</a>
+            <a href="skills.html">ทักษะ</a>
+            <a href="projects.html">โปรเจกต์</a>
+            <a href="homework.html" class="active">ผลงานการบ้าน</a>
+            <a href="cv.html">CV</a>
+            <a href="contact.html">ติดต่อฉัน</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ส่วนผลงานการบ้าน (Dynamic Cards) -->
+        <section class="homework">
+            <h2 class="heading">ผลงาน<span>การบ้าน</span></h2>
+            <p class="section-intro">
+                รวมการบ้านรายวิชา Backend Developer ชุดที่ 2 - 7 ของผม
+                กดปุ่ม "ดูรายละเอียด" เพื่ออ่านข้อมูลเพิ่มเติม หรือกด "ดาวน์โหลด" เพื่อรับไฟล์ .zip ของการบ้านชุดนั้น
+            </p>
+
+            <div class="hw-actions" data-reveal>
+                <button type="button" class="btn" id="addCardBtn">+ เพิ่มการ์ดการบ้าน</button>
+            </div>
+            <p class="hw-note">การ์ดที่เพิ่มใหม่จะถูกบันทึกไว้ในเบราว์เซอร์ของคุณ (localStorage) โดยอัตโนมัติ</p>
+
+            <!-- ฟอร์มเพิ่มการ์ดการบ้านใหม่ -->
+            <div class="hw-form-wrap" id="hwFormWrap" hidden>
+                <form id="addHwForm" class="hw-form">
+                    <h3>เพิ่มการ์ดการบ้านใหม่</h3>
+                    <div class="hw-form-field">
+                        <label for="hwTitle">ชื่อการบ้าน</label>
+                        <input type="text" id="hwTitle" placeholder="เช่น การบ้านชุดที่ 9 - ระบบสมาชิก" required>
+                    </div>
+                    <div class="hw-form-field">
+                        <label for="hwDesc">คำอธิบาย</label>
+                        <textarea id="hwDesc" rows="4" placeholder="อธิบายสั้น ๆ ว่าการบ้านชุดนี้ทำอะไร" required></textarea>
+                    </div>
+                    <div class="hw-form-field">
+                        <label for="hwUrl">ลิงก์ไฟล์สำหรับดาวน์โหลด (จะใส่หรือไม่ก็ได้)</label>
+                        <input type="url" id="hwUrl" placeholder="https://...">
+                    </div>
+                    <div class="hw-form-btns">
+                        <button type="submit" class="btn">บันทึกการ์ด</button>
+                        <button type="button" class="btn btn-outline" id="cancelAddBtn">ยกเลิก</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- รายการการ์ดการบ้าน -->
+            <div class="hw-container" id="hwContainer">
+                <article class="hw-card" data-reveal>
+                    <div class="hw-card-top"><span class="hw-number">ชุดที่ 2</span></div>
+                    <h3>Address Book App</h3>
+                    <p class="hw-desc">โปรแกรมสมุดรายชื่อบน Windows Forms (C# .NET)
+                        เพิ่มและแสดงรายชื่อพร้อมเบอร์โทรศัพท์ผ่านหน้าจอ GUI</p>
+                    <div class="hw-buttons">
+                        <button type="button" class="btn hw-view"
+                            data-title="การบ้านชุดที่ 2 - Address Book App"
+                            data-detail="โปรแกรมสมุดรายชื่อ (Address Book) พัฒนาด้วย C# Windows Forms บน .NET&#10;&#10;สิ่งที่ได้ฝึก:&#10;- การออกแบบหน้าจอ GUI ด้วย WinForms (TextBox, Button, ListView)&#10;- การเขียน Event Handler รับข้อมูลจากผู้ใช้&#10;- โครงสร้างโปรเจกต์ Visual Studio และการ Build โปรแกรม&#10;&#10;ไฟล์ในชุดนี้: โซลูชัน AddressBookApp พร้อมซอร์สโค้ดและไฟล์โปรแกรมที่คอมไพล์แล้ว">ดูรายละเอียด</button>
+                        <a class="btn btn-outline" href="downloads/hw-2_6810301018.zip" download>ดาวน์โหลด .zip</a>
+                    </div>
+                </article>
+
+                <article class="hw-card" data-reveal>
+                    <div class="hw-card-top"><span class="hw-number">ชุดที่ 3</span></div>
+                    <h3>สรุปความรู้ SDLC และ SRS</h3>
+                    <p class="hw-desc">เอกสารสรุปความหมายและขั้นตอนของ SDLC เปรียบเทียบ Waterfall กับ Agile
+                        และโครงสร้างเอกสาร SRS</p>
+                    <div class="hw-buttons">
+                        <button type="button" class="btn hw-view"
+                            data-title="การบ้านชุดที่ 3 - สรุปความรู้ SDLC และ SRS"
+                            data-detail="เอกสาร Markdown สรุปแนวคิดพื้นฐานของการพัฒนาซอฟต์แวร์&#10;&#10;เนื้อหาหลัก:&#10;- ความหมายและขั้นตอนของ SDLC (Planning, Analysis, Design, Implementation, Testing, Maintenance)&#10;- เปรียบเทียบ Waterfall Model กับ Agile Model&#10;- ความสำคัญของ SDLC ต่อคุณภาพซอฟต์แวร์&#10;- ความหมายและโครงสร้างของเอกสาร SRS (Software Requirements Specification)">ดูรายละเอียด</button>
+                        <a class="btn btn-outline" href="downloads/hw-3_6810301018.zip" download>ดาวน์โหลด .zip</a>
+                    </div>
+                </article>
+
+                <article class="hw-card" data-reveal>
+                    <div class="hw-card-top"><span class="hw-number">ชุดที่ 4</span></div>
+                    <h3>File Processing - CSV Viewer</h3>
+                    <p class="hw-desc">โปรแกรม C# WinForms อ่านและแสดงข้อมูลจากไฟล์ CSV ขนาด 500 แถว
+                        พร้อมรายงานผลการทดสอบโปรแกรม</p>
+                    <div class="hw-buttons">
+                        <button type="button" class="btn hw-view"
+                            data-title="การบ้านชุดที่ 4 - File Processing (CSV Viewer)"
+                            data-detail="โปรแกรมอ่านและประมวลผลไฟล์ พัฒนาด้วย C# Windows Forms (.NET Framework 4.8)&#10;&#10;สิ่งที่ได้ฝึก:&#10;- การอ่านไฟล์ข้อความและไฟล์ CSV (malware_500.csv จำนวน 500 รายการ)&#10;- การแสดงข้อมูลในตารางบนหน้าจอ&#10;- การทดสอบโปรแกรมและจัดทำรายงานผลการทดสอบ (Testing Report) ในรูปแบบ Excel">ดูรายละเอียด</button>
+                        <a class="btn btn-outline" href="downloads/hw-4_6810301018.zip" download>ดาวน์โหลด .zip</a>
+                    </div>
+                </article>
+
+                <article class="hw-card" data-reveal>
+                    <div class="hw-card-top"><span class="hw-number">ชุดที่ 5</span></div>
+                    <h3>เอกสาร URS - ระบบ POS</h3>
+                    <p class="hw-desc">เอกสารข้อกำหนดความต้องการของผู้ใช้ (URS)
+                        สำหรับระบบขายหน้าร้าน Golden Place</p>
+                    <div class="hw-buttons">
+                        <button type="button" class="btn hw-view"
+                            data-title="การบ้านชุดที่ 5 - เอกสาร URS ระบบ POS Golden Place"
+                            data-detail="เอกสาร User Requirements Specification (URS) ของระบบขายหน้าร้าน (POS) ร้าน Golden Place&#10;&#10;เนื้อหาหลัก:&#10;- การเก็บและวิเคราะห์ความต้องการของผู้ใช้งานจริง&#10;- ขอบเขตของระบบและกลุ่มผู้ใช้งาน&#10;- Functional และ Non-functional Requirements&#10;&#10;ไฟล์ในชุดนี้: เอกสาร PDF ฉบับสมบูรณ์">ดูรายละเอียด</button>
+                        <a class="btn btn-outline" href="downloads/hw-5_6810301018.zip" download>ดาวน์โหลด .zip</a>
+                    </div>
+                </article>
+
+                <article class="hw-card" data-reveal>
+                    <div class="hw-card-top"><span class="hw-number">ชุดที่ 6</span></div>
+                    <h3>UML Diagrams</h3>
+                    <p class="hw-desc">การออกแบบระบบด้วยแผนภาพ UML
+                        เพื่อสื่อสารโครงสร้างและการทำงานของซอฟต์แวร์</p>
+                    <div class="hw-buttons">
+                        <button type="button" class="btn hw-view"
+                            data-title="การบ้านชุดที่ 6 - UML Diagrams"
+                            data-detail="เอกสารการออกแบบระบบด้วยแผนภาพ UML (Unified Modeling Language)&#10;&#10;สิ่งที่ได้ฝึก:&#10;- การวิเคราะห์ระบบและแปลงความต้องการเป็นแผนภาพ&#10;- การเขียนแผนภาพ UML มาตรฐานเพื่อสื่อสารกับทีมพัฒนา&#10;&#10;ไฟล์ในชุดนี้: เอกสาร PDF รวมแผนภาพ UML ทั้งหมด">ดูรายละเอียด</button>
+                        <a class="btn btn-outline" href="downloads/hw-6_6810301018.zip" download>ดาวน์โหลด .zip</a>
+                    </div>
+                </article>
+
+                <article class="hw-card" data-reveal>
+                    <div class="hw-card-top"><span class="hw-number">ชุดที่ 7</span></div>
+                    <h3>IIS Static Website</h3>
+                    <p class="hw-desc">เว็บไซต์แนะนำตัวด้วย HTML + CSS
+                        ติดตั้งบน IIS Web Server ที่พอร์ต 8080 และ 8081</p>
+                    <div class="hw-buttons">
+                        <button type="button" class="btn hw-view"
+                            data-title="การบ้านชุดที่ 7 - IIS Static Website"
+                            data-detail="เว็บไซต์แนะนำตัวแบบ Static พัฒนาด้วย HTML5 + External CSS และติดตั้งบน IIS&#10;&#10;สิ่งที่ได้ฝึก:&#10;- การเปิดใช้งาน IIS บน Windows และสร้าง Website ใหม่&#10;- การกำหนด Binding พอร์ต 8080 (HTML) และ 8081 (ASP.NET)&#10;- การตั้งค่า Default Document ผ่าน web.config&#10;&#10;ไฟล์ในชุดนี้: ซอร์สโค้ดเว็บทั้งสองพอร์ต ภาพหน้าจอ และคู่มือการตั้งค่า (PDF)">ดูรายละเอียด</button>
+                        <a class="btn btn-outline" href="downloads/hw-7_6810301018.zip" download>ดาวน์โหลด .zip</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- หน้าต่างแสดงรายละเอียดการบ้าน -->
+            <div class="hw-modal" id="hwModal" hidden>
+                <div class="hw-modal-box">
+                    <button type="button" class="hw-modal-close" id="hwModalClose" aria-label="ปิดหน้าต่างรายละเอียด">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.7 4.3 12 10.6l6.3-6.3 1.4 1.4L13.4 12l6.3 6.3-1.4 1.4L12 13.4l-6.3 6.3-1.4-1.4L10.6 12 4.3 5.7 5.7 4.3z"/></svg>
+                    </button>
+                    <h3 id="hwModalTitle">รายละเอียดการบ้าน</h3>
+                    <p id="hwModalDetail"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; พ.ศ. 2569 เกียรติศักดิ์ ปรีชานนท์ | สงวนลิขสิทธิ์ทุกประการ</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#" aria-label="กลับขึ้นด้านบนสุดของหน้า">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 5 8 8-1.4 1.4L13 8.8V20h-2V8.8l-5.6 5.6L4 13l8-8z"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="homework.js"></script>
+</body>
+</html>
