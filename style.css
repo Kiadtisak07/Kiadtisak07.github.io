@@ -1249,3 +1249,282 @@ html.js [data-reveal].show {
         text-align: center;
     }
 }
+
+/* ============================================================
+   HW9 : ส่วนเพิ่มเติมสำหรับ ASP.NET (Guestbook / ฟอร์มเซิร์ฟเวอร์)
+   ============================================================ */
+
+/* ---------- ข้อความแจ้งเตือน / ผลลัพธ์จากเซิร์ฟเวอร์ ---------- */
+.gb-error {
+    color: #ff6b6b;
+    font-size: 1.4rem;
+    min-height: 1.8rem;
+    margin: .4rem 0 1rem;
+}
+
+.gb-success {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    background: rgba(46, 204, 113, .15);
+    border: .2rem solid #2ecc71;
+    color: #2ecc71;
+    font-size: 1.5rem;
+    padding: 1.2rem 1.6rem;
+    border-radius: .8rem;
+    margin-bottom: 2rem;
+}
+
+.gb-success .icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+/* กล่องผลลัพธ์หลังส่งฟอร์มติดต่อ (contact.aspx) */
+.form-result {
+    max-width: 70rem;
+    margin: 0 auto 3rem;
+    background: var(--second-bg-color);
+    border: .2rem solid var(--main-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    box-shadow: 0 0 1.5rem var(--main-soft);
+}
+
+.form-result h3 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 2.4rem;
+    color: var(--main-color);
+    margin-bottom: 1.5rem;
+}
+
+.form-result h3 .icon {
+    font-size: 2.6rem;
+}
+
+.form-result p {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-result ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.form-result li {
+    font-size: 1.5rem;
+    line-height: 1.9;
+    padding: .6rem 0;
+    border-bottom: .1rem dashed rgba(255, 255, 255, .12);
+    word-break: break-word;
+}
+
+.form-result li strong {
+    color: var(--main-color);
+}
+
+/* ---------- สมุดเยี่ยม (Guestbook) ---------- */
+.guestbook {
+    padding-bottom: 8rem;
+}
+
+.gb-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 3rem;
+    align-items: start;
+    max-width: 110rem;
+    margin: 0 auto;
+}
+
+.gb-form-box,
+.gb-list-box {
+    background: var(--second-bg-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+}
+
+.gb-form-box {
+    border-top: .5rem solid var(--main-color);
+    position: sticky;
+    top: 10rem;
+}
+
+.gb-form-box h3,
+.gb-list-box h3 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.gb-field {
+    margin-bottom: 1.8rem;
+}
+
+.gb-field label {
+    display: block;
+    font-size: 1.5rem;
+    margin-bottom: .6rem;
+}
+
+.gb-field input,
+.gb-field textarea {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border: .2rem solid var(--main-color);
+    border-radius: .6rem;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.gb-field input::placeholder,
+.gb-field textarea::placeholder {
+    color: #8b93a1;
+}
+
+.gb-counter {
+    display: block;
+    text-align: right;
+    font-size: 1.3rem;
+    color: #aab0bb;
+    margin-top: .5rem;
+}
+
+.gb-count {
+    display: inline-block;
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding: .2rem 1.2rem;
+    border-radius: 999px;
+}
+
+.gb-entry {
+    background: var(--bg-color);
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 1.6rem;
+    border-left: .3rem solid var(--main-color);
+}
+
+.gb-entry-top {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.gb-avatar {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4.4rem;
+    height: 4.4rem;
+    flex-shrink: 0;
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    font-size: 2rem;
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+.gb-entry-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.gb-entry-name {
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.gb-entry-time {
+    font-size: 1.3rem;
+    color: #aab0bb;
+}
+
+.gb-entry-message {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: #d3d7de;
+    margin-bottom: 1rem;
+    word-break: break-word;
+}
+
+.gb-entry-ip {
+    font-size: 1.2rem;
+    color: #7a828f;
+}
+
+.gb-server-info {
+    text-align: center;
+    font-size: 1.4rem;
+    color: #aab0bb;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: .1rem dashed rgba(255, 255, 255, .12);
+}
+
+/* ข้อมูลจากเซิร์ฟเวอร์บนหน้า CV */
+.cv-updated {
+    font-size: 1.4rem;
+    color: #aab0bb;
+    text-align: center;
+    font-style: italic;
+    margin-top: 1rem;
+}
+
+.cv-side .btn {
+    margin: 1.5rem 0 .5rem;
+}
+
+@media (max-width: 850px) {
+    .gb-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .gb-form-box {
+        position: static;
+    }
+}
+
+/* ---------- สไตล์สำหรับสั่งพิมพ์หน้า CV ---------- */
+@media print {
+
+    .header,
+    .footer,
+    .menu-btn,
+    .cv-side .btn {
+        display: none !important;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+    }
+
+    .cv-side,
+    .cv-block {
+        background: #fff;
+        border-color: #000;
+    }
+
+    .cv-side h3,
+    .cv-side .cv-sub,
+    .cv-block li,
+    .cv-block li strong,
+    .cv-contact li {
+        color: #000;
+    }
+
+    section {
+        padding-top: 2rem;
+    }
+}

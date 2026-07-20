@@ -1,12 +1,12 @@
-# Personal Portfolio Website — การบ้าน HW 8 (HTML + CSS + Cloud)
+# Personal Portfolio Website — การบ้าน HW 8 + HW 9 (HTML + CSS + ASP.NET + Guestbook)
 
 เว็บไซต์ Portfolio ส่วนตัวของ **เกียรติศักดิ์ ปรีชานนท์ (นิว)** — รหัสนักศึกษา 6810301018
 นักศึกษาสาขาวิศวกรรมคอมพิวเตอร์ คณะเทคโนโลยีดิจิทัล สถาบันเทคโนโลยีจิตรลดา (CDTI)
 
-- **Local (IIS):** http://localhost:8080
-- **Cloud (GitHub Pages):** https://kiadtisak07.github.io
+- **Local (IIS):** http://localhost:8080 (รองรับ ASP.NET — ต้องรันบน IIS เพื่อใช้หน้า .aspx)
+- **Cloud (GitHub Pages):** https://kiadtisak07.github.io (Static Hosting — แสดงเฉพาะหน้า HTML)
 
-## โครงสร้างหน้าเว็บ (8 หน้า)
+## โครงสร้างหน้าเว็บ
 
 | ไฟล์ | หน้า |
 |--|--|
@@ -16,14 +16,16 @@
 | `skills.html` | ทักษะ — แถบเลื่อนไอคอน |
 | `projects.html` | โปรเจกต์ — การ์ดผลงาน 4 ชิ้น |
 | `homework.html` | ผลงานการบ้าน — การ์ดชุดที่ 2-7 + เพิ่มการ์ดใหม่ได้ (localStorage) |
-| `cv.html` | ประวัติย่อ (CV / Resume) |
-| `contact.html` | ติดต่อฉัน — ฟอร์มส่งข้อความผ่านอีเมล |
+| `cv.aspx` | ประวัติย่อ (CV / Resume) — ASP.NET แสดงวันที่จากเซิร์ฟเวอร์ + ปุ่มพิมพ์ |
+| `contact.aspx` | ติดต่อฉัน — ฟอร์มส่งแบบ POST ประมวลผลด้วย ASP.NET |
+| `guestbook.aspx` | สมุดเยี่ยม — รับ/แสดงข้อความด้วย C# (HW 9) |
 
 ## เทคโนโลยี
 
 - HTML5 + CSS3 (Flexbox / Grid, Responsive ทุกขนาดจอ, ผ่าน W3C Validator)
-- JavaScript ล้วน ไม่พึ่งไลบรารีหลัก (typing effect, scroll reveal, การ์ดการบ้านแบบ dynamic)
-- Deploy: IIS (พอร์ต 8080) และ GitHub Pages
+- JavaScript ล้วน ไม่พึ่งไลบรารีหลัก (typing effect, scroll reveal, การ์ดการบ้านแบบ dynamic, ตรวจสอบฟอร์ม)
+- ASP.NET (C# inline) — Server-side ด้วย `<%= %>`, Request.Form, static List สำหรับ Guestbook
+- Deploy: IIS (พอร์ต 8080, รองรับ .aspx) และ GitHub Pages (static)
 
 ## ติดต่อ
 

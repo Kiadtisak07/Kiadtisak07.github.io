@@ -90,27 +90,6 @@ if (typedEl) {
     typeLoop();
 }
 
-/* ==================== ฟอร์มติดต่อ: ส่งข้อความผ่านแอปอีเมล ==================== */
-const contactForm = document.querySelector('#contactForm');
-
-if (contactForm) {
-    contactForm.addEventListener('submit', (event) => {
-        event.preventDefault();
-
-        const fullName = document.getElementById('fullName').value;
-        const emailAddress = document.getElementById('emailAddress').value;
-        const mobileNumber = document.getElementById('mobileNumber').value;
-        const emailSubject = document.getElementById('emailSubject').value;
-        const messageContent = document.getElementById('messageContent').value;
-
-        const emailBody =
-            'ชื่อ-นามสกุล: ' + fullName + '\n' +
-            'อีเมล: ' + emailAddress + '\n' +
-            'เบอร์โทรศัพท์: ' + mobileNumber + '\n\n' +
-            'ข้อความ:\n' + messageContent;
-
-        window.location.href = 'mailto:kiadtisakpreechanon05@gmail.com'
-            + '?subject=' + encodeURIComponent(emailSubject)
-            + '&body=' + encodeURIComponent(emailBody);
-    });
-}
+/* หมายเหตุ: ฟอร์มติดต่อย้ายไปประมวลผลฝั่งเซิร์ฟเวอร์ที่ contact.aspx แล้ว
+   การตรวจสอบก่อนส่ง (validateContact) และของสมุดเยี่ยม (validateGuestbook)
+   เขียนไว้แบบ inline ในแต่ละหน้า .aspx โดยตรง */

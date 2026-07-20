@@ -1,3 +1,12 @@
+<%@ Page Language="C#" %>
+<script runat="server">
+    /* หน้า CV — ใช้ ASP.NET แสดงวันที่ปัจจุบันจากเซิร์ฟเวอร์ (ข้อมูล ณ วันที่ล่าสุด) */
+    string ThaiDate(DateTime dt)
+    {
+        string[] m = { "ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.", "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค." };
+        return string.Format("{0} {1} {2}", dt.Day, m[dt.Month - 1], dt.Year + 543);
+    }
+</script>
 <!DOCTYPE html>
 <html lang="th" class="no-js">
 <head>
@@ -25,8 +34,9 @@
             <a href="skills.html">ทักษะ</a>
             <a href="projects.html">โปรเจกต์</a>
             <a href="homework.html">ผลงานการบ้าน</a>
-            <a href="cv.html" class="active">CV</a>
-            <a href="contact.html">ติดต่อฉัน</a>
+            <a href="cv.aspx" class="active">CV</a>
+            <a href="contact.aspx">ติดต่อฉัน</a>
+            <a href="guestbook.aspx">สมุดเยี่ยม</a>
         </nav>
     </header>
 
@@ -43,6 +53,8 @@
                     <p class="cv-sub">Kiadtisak Preechanon (นิว)</p>
                     <p class="cv-sub">นักศึกษาวิศวกรรมคอมพิวเตอร์ ชั้นปีที่ 2</p>
                     <p class="cv-sub">รหัสนักศึกษา 6810301018</p>
+
+                    <button type="button" class="btn" onclick="printCV()">พิมพ์ CV นี้</button>
 
                     <h4>ช่องทางติดต่อ</h4>
                     <ul class="cv-contact">
@@ -121,11 +133,14 @@
                             </li>
                             <li>
                                 <strong>ผลงานรายวิชา Backend Developer</strong>
-                                พัฒนาโปรแกรม Windows Forms, การประมวลผลไฟล์ CSV, เอกสาร URS, แผนภาพ UML
-                                และติดตั้งเว็บไซต์บน IIS Web Server
+                                พัฒนาโปรแกรม Windows Forms, การประมวลผลไฟล์ CSV, เอกสาร URS, แผนภาพ UML,
+                                ติดตั้งเว็บไซต์บน IIS Web Server และพัฒนาเว็บ Dynamic ด้วย ASP.NET
                             </li>
                         </ul>
                     </section>
+
+                    <!-- ข้อมูลจากเซิร์ฟเวอร์ (ASP.NET) -->
+                    <p class="cv-updated">ข้อมูล CV ปรับปรุงล่าสุด ณ วันที่ <%= ThaiDate(DateTime.Now) %> (แสดงโดยเซิร์ฟเวอร์ ASP.NET)</p>
                 </div>
             </div>
         </section>
@@ -134,7 +149,7 @@
     <!-- ส่วนท้ายเว็บไซต์ -->
     <footer class="footer">
         <div class="footer-text">
-            <p>Copyright &copy; พ.ศ. 2569 เกียรติศักดิ์ ปรีชานนท์ | สงวนลิขสิทธิ์ทุกประการ</p>
+            <p>Copyright &copy; พ.ศ. <%= DateTime.Now.Year + 543 %> เกียรติศักดิ์ ปรีชานนท์ | สงวนลิขสิทธิ์ทุกประการ</p>
         </div>
         <div class="footer-iconTop">
             <a href="#" aria-label="กลับขึ้นด้านบนสุดของหน้า">
@@ -143,6 +158,12 @@
         </div>
     </footer>
 
+    <!-- JavaScript: สั่งพิมพ์หน้า CV -->
+    <script>
+        function printCV() {
+            window.print();
+        }
+    </script>
     <script src="script.js"></script>
 </body>
 </html>
